@@ -1,0 +1,20 @@
+{
+  "name": "shohan/sh-lms",
+  "type": "wordpres-plugin",
+  "license": "GPL-2.0-only",
+  "autoload": {
+    "psr-4": {
+      "Shohan\\ShLms\\": "includes/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Shohanur Rahman",
+      "email": "dev.shohanur@gmail.com"
+    }
+  ],
+  "minimum-stability": "stable",
+  "require": {
+    "php": ">=7.4"
+  }
+}

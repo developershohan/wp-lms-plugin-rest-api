@@ -33,6 +33,7 @@ class ShLms
         SingleCourse::instance()->init();
         ShLmsShortcode::instance()->init();
         ShLmsRestApi::instance()->init();
+        ShLmsPlayer::instance()->init();
     }
 
     public function init_hooks()
